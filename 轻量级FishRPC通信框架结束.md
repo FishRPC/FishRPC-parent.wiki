@@ -1,21 +1,21 @@
 Welcome to the FishRPC-parent wiki!
-轻量级RPC通信框架
-•	概述
-•	性能
-•	引入Jar 
-o	mave依赖
-o	JWS依赖
-•	配置文件 
-o	客户端
-o	服务端
-•	Demo 
-o	服务端暴露RPC服务
-o	服务端启动RPC端口监听
-o	客户端使用RPC
+* 轻量级RPC通信框架
+* •	概述
+* •	性能
+* •	引入Jar 
+* o	mave依赖
+* o	JWS依赖
+* •	配置文件 
+* o	客户端
+* o	服务端
+* •	Demo 
+* o	服务端暴露RPC服务
+* o	服务端启动RPC端口监听
+* o	客户端使用RPC
 概述
-1.	FishRPC框架基于Netty4.x通信技术，结合Kryo高效java对象序列化。为java开发提供一个非常轻量RPC功能。
-2.	支持JMX查看耗时排行
-3.	FishRPC理念：简单方便 & 性能高
+* 1.	FishRPC框架基于Netty4.x通信技术，结合Kryo高效java对象序列化。为java开发提供一个非常轻量RPC功能。
+* 2.	支持JMX查看耗时排行
+* 3.	FishRPC理念：简单方便 & 性能高
 性能
 windows 8G内存  双CPU并发  1000 服务器做 加法和减法（sleep 50ms）  耗时 2s
  
